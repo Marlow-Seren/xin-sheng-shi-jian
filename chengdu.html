@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>第二个推荐地点：成都</title>
+    <style>
+    
+    body {
+        margin: 0;
+        padding: 0;
+        background-color: #ffffff; 
+        overflow-x: hidden; 
+        position: relative;
+    }
+
+    
+    body::before {
+        content: "";
+        position: fixed;
+        top: -10%;
+        left: -10%;
+        width: 50vw;
+        height: 50vw;
+        background: radial-gradient(circle, rgba(255,182,193,0.8) 0%, rgba(255,255,255,0) 70%); 
+        filter: blur(50px); 
+        z-index: -1;
+        animation: float1 4s infinite alternate ease-in-out; 
+    }
+
+    body::after {
+        content: "";
+        position: fixed;
+        bottom: -10%;
+        right: -10%;
+        width: 60vw;
+        height: 60vw;
+        background: radial-gradient(circle, rgba(173,216,230,0.8) 0%, rgba(255,255,255,0) 70%); 
+        filter: blur(50px);
+        z-index: -1;
+        animation: float2 6s infinite alternate ease-in-out;
+    }
+
+    
+    @keyframes float1 {
+        0% { transform: translate(0, 0); }
+        100% { transform: translate(15vw, 10vh); }
+    }
+
+    @keyframes float2 {
+        0% { transform: translate(0, 0); }
+        100% { transform: translate(-15vw, -10vh); }
+    }
+
+   
+    img {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    img:hover {
+        transform: scale(1.05);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        position: relative; 
+        z-index: 10;        
+    }
+    .city-nav {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(6px);
+  text-align: center;
+  padding: 12px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #ddd;
+}
+
+.city-nav a {
+  margin: 0 18px;
+  font-size: 16px;
+  color: #333;
+  text-decoration: none;
+  font-family: "SimHei", sans-serif;
+}
+
+.city-nav a:hover {
+  color: #d94a3d;
+  border-bottom: 2px solid #d94a3d;
+  padding-bottom: 4px;
+}
+
+.city-nav a.active {
+  color: #d94a3d;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+    <img src="chengduqian.png" style="width: 100%; display: block;">
+    <nav class="city-nav">
+        <a href="index.html">首页</a >
+        <a href="beijing.html">北京</a >
+        <a href="chengdu.html" class="active">成都</a >
+        <a href="xian.html">西安</a >
+        <a href="changsha.html">长沙</a >
+        <a href="hangzhou.html">杭州</a >
+    </nav>
+    <h1 style="font-family:'SimHei';text-align:center;">成都</h1>
+    <p>成都，一座慵懒温柔又热辣鲜活的城市。千年蜀韵沉淀市井温柔，青山绿水包裹人间烟火，古老街巷与新潮商圈相融，安逸又治愈。</p >
+    <p>来成都，必打卡这些地方：</p >
+    <p>成都大熊猫基地：看国宝慵懒吃竹、嬉戏打滚，解锁治愈所有不开心的快乐；</p >
+    <img src="daxiongmao.jpg" width="500">
+    <p>宽窄巷子：老成都街巷缩影，青瓦灰墙、古院老巷，感受老蓉城的慢生活；</p >
+    <img src="kuanzhaixiangzi.jpg" width="500">
+    <p>都江堰：千年水利奇迹，青山环抱、江水奔涌，感受古人的超级智慧；</p >
+    <img src="dujiangyan.jpg" width="500">
+    <p>青城山：青城天下幽，山林清幽、空气清新，适合避暑吸氧、静心放松；</p >
+    <img src="qingchengshan.jpg" width="500">
+    <p>东郊记忆：复古工业风文创街区，网红打卡圣地，文艺氛围感十足。</p >
+    <img src="dongjiaojiyi.jpg" width="500">
+    <p>美食别错过：牛油火锅、串串香、担担面、龙抄手、钟水饺、冰粉、兔头。</p >
+    <p>出行小贴士：节奏很慢适合慢游；春秋气候最舒服；市区景点地铁基本直达；本地人生活惬意随性，来了就不想走。</p >
+</body>
+</html>

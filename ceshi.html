@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>城市旅行</title>
+<style>
+    body {
+        margin: 0;
+        padding: 60px 20px;
+        font-family: 'SimHei', 'Microsoft YaHei', sans-serif;
+        /* 保留你的风景背景图，若本地文件名不同请替换 */
+        background: url('1688453333865029.png') no-repeat center/cover; 
+        background-color: #f5f7fa;
+        color: #121111;
+        min-height: 100vh;
+        box-sizing: border-box;
+    }
+    
+    h1 {
+        text-align: center;
+        font-size: 48px;
+        color: #2980b9;
+        margin: 0 0 20px 0;
+        letter-spacing: 2px;
+        text-shadow: 1px 1px 3px rgba(255,255,255,0.6);
+    }
+
+    /* 文案容器：限制宽度，居中，防截断 */
+    .intro-text {
+        text-align: center;
+        font-size: 22px;
+        line-height: 1.8;
+        color: #131313;
+        max-width: 700px; /* 限制宽度，配合<br>完美换行 */
+        margin: 0 auto 15px auto; 
+        padding: 0 20px;
+        text-shadow: 1px 1px 2px rgba(255,255,255,0.8);
+    }
+
+    .sub-text {
+        text-align: center;
+        font-size: 16px;
+        margin: 0 0 50px 0; /* 与卡片拉开距离 */
+        color: #333;
+        text-shadow: 1px 1px 2px rgba(255,255,255,0.8);
+    }
+
+    /* 卡片布局：恢复6个卡片（含测试页） */
+    .card-container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        max-width: 900px;
+        margin: 0 auto;
+    }
+
+    .city-card {
+        display: block;
+        width: 180px;
+        height: 80px;
+        line-height: 80px;
+        text-align: center;
+        background: rgba(255, 255, 255, 0.65);
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        text-decoration: none;
+        color: #2980b9;
+        font-size: 18px;
+        transition: all 0.3s ease;
+        backdrop-filter: blur(5px);
+    }
+
+    .city-card:hover {
+        transform: translateY(-5px);
+        background: rgba(255, 255, 255, 0.85);
+        box-shadow: 0 8px 20px rgba(41, 128, 185, 0.25);
+    }
+</style>
+</head>
+<body>
+
+    <h1>Welcome!</h1>
+    
+    <!-- 完整文案 + 手动换行<br>，不再拥挤截断 -->
+    <div class="intro-text">
+        从古城墙垣到山野清风，从热闹街巷到湖畔晚风。<br>
+        多样的城市，藏着各不相同的浪漫。<br>
+        在这里找到合适的出行方案，慢慢感受各地独有的味道。
+    </div>
+    
+    <div class="sub-text">你可以点击下面的链接跳转</div>
+
+    <div class="card-container">
+        <a href="beijing.html" class="city-card">北京</a >
+        <a href="chengdu.html" class="city-card">成都</a >
+        <a href="xian.html" class="city-card">西安</a >
+        <a href="changsha.html" class="city-card">长沙</a >
+        <a href="hangzhou.html" class="city-card">杭州</a >
+        
+    </div>
+
+</body>
+</html>

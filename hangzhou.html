@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>第五个推荐地点：杭州</title>
+    <style>
+    
+    body {
+        margin: 0;
+        padding: 0;
+        background-color: #ffffff; 
+        overflow-x: hidden; 
+        position: relative;
+    }
+
+    
+    body::before {
+        content: "";
+        position: fixed;
+        top: -10%;
+        left: -10%;
+        width: 50vw;
+        height: 50vw;
+        background: radial-gradient(circle, rgba(255,182,193,0.8) 0%, rgba(255,255,255,0) 70%); 
+        filter: blur(50px); 
+        z-index: -1;
+        animation: float1 4s infinite alternate ease-in-out; 
+    }
+
+    body::after {
+        content: "";
+        position: fixed;
+        bottom: -10%;
+        right: -10%;
+        width: 60vw;
+        height: 60vw;
+        background: radial-gradient(circle, rgba(173,216,230,0.8) 0%, rgba(255,255,255,0) 70%); 
+        filter: blur(50px);
+        z-index: -1;
+        animation: float2 6s infinite alternate ease-in-out;
+    }
+
+    
+    @keyframes float1 {
+        0% { transform: translate(0, 0); }
+        100% { transform: translate(15vw, 10vh); }
+    }
+
+    @keyframes float2 {
+        0% { transform: translate(0, 0); }
+        100% { transform: translate(-15vw, -10vh); }
+    }
+
+   
+    img {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    img:hover {
+        transform: scale(1.05);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        position: relative; 
+        z-index: 10;        
+    }
+       .city-nav {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(6px);
+  text-align: center;
+  padding: 12px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #ddd;
+}
+
+.city-nav a {
+  margin: 0 18px;
+  font-size: 16px;
+  color: #333;
+  text-decoration: none;
+  font-family: "SimHei", sans-serif;
+}
+
+.city-nav a:hover {
+  color: #d94a3d;
+  border-bottom: 2px solid #d94a3d;
+  padding-bottom: 4px;
+}
+
+.city-nav a.active {
+  color: #d94a3d;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+    <img src="hangzhouqian.png" style="width: 100%; display: block;">
+    <nav class="city-nav">
+        <a href="index.html">首页</a >
+        <a href="beijing.html">北京</a >
+        <a href="chengdu.html">成都</a >
+        <a href="xian.html">西安</a >
+        <a href="changsha.html">长沙</a >
+        <a href="hangzhou.html" class="active">杭州</a >
+    </nav>
+    <h1 style="font-family:'SimHei';text-align:center;">杭州</h1>
+    <p>杭州，一座浸润江南诗意的城市。湖山含韵，烟雨温柔，一汪西湖藏尽江南浪漫。</p >
+    <p>来杭州，必打卡这些地方：</p >
+    <p>西湖：漫步苏堤、白堤，静待三潭印月，晚风漫过湖面，感受“水光潋滟”；</p >
+    <img src="xihu.jpg" width="500">
+    <p>灵隐寺：隐于青山古木间，梵音清幽，寻一份安宁；</p >
+    <img src="lingyinsi.jpg" width="500">
+    <p>雷峰塔：登塔俯瞰西湖全景，落日时分格外动人；</p >
+    <img src="leifengta.jpg" width="500">
+    <p>龙井村：茶园层层叠叠，品一杯西湖龙井；</p >
+    <img src="longjingcun.jpg" width="500">
+    <p>西溪国家湿地公园：坐摇橹船穿行芦苇水巷，看白鹭掠过水面，体会“西溪且留下”的悠然。</p >
+    <img src="xixiguojiashidigongyuan.jpg" width="500">
+    <p>美食别错过：东坡肉、龙井虾仁、片儿川、定胜糕、葱包桧。</p >
+    <p>出行小贴士：杭州节奏舒缓，适合慢慢逛，雨天更有江南韵味。
+</p >
+</body>
+</html>

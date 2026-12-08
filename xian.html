@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>第三个推荐地点：西安</title>
+    <style>
+    
+    body {
+        margin: 0;
+        padding: 0;
+        background-color: #ffffff; 
+        overflow-x: hidden; 
+        position: relative;
+    }
+
+    
+    body::before {
+        content: "";
+        position: fixed;
+        top: -10%;
+        left: -10%;
+        width: 50vw;
+        height: 50vw;
+        background: radial-gradient(circle, rgba(255,182,193,0.8) 0%, rgba(255,255,255,0) 70%); 
+        filter: blur(50px); 
+        z-index: -1;
+        animation: float1 4s infinite alternate ease-in-out; 
+    }
+
+    body::after {
+        content: "";
+        position: fixed;
+        bottom: -10%;
+        right: -10%;
+        width: 60vw;
+        height: 60vw;
+        background: radial-gradient(circle, rgba(173,216,230,0.8) 0%, rgba(255,255,255,0) 70%); 
+        filter: blur(50px);
+        z-index: -1;
+        animation: float2 6s infinite alternate ease-in-out;
+    }
+
+    
+    @keyframes float1 {
+        0% { transform: translate(0, 0); }
+        100% { transform: translate(15vw, 10vh); }
+    }
+
+    @keyframes float2 {
+        0% { transform: translate(0, 0); }
+        100% { transform: translate(-15vw, -10vh); }
+    }
+
+   
+    img {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    img:hover {
+        transform: scale(1.05);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        position: relative; 
+        z-index: 10;        
+    }
+    .city-nav {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(6px);
+  text-align: center;
+  padding: 12px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #ddd;
+}
+
+.city-nav a {
+  margin: 0 18px;
+  font-size: 16px;
+  color: #333;
+  text-decoration: none;
+  font-family: "SimHei", sans-serif;
+}
+
+.city-nav a:hover {
+  color: #d94a3d;
+  border-bottom: 2px solid #d94a3d;
+  padding-bottom: 4px;
+}
+
+.city-nav a.active {
+  color: #d94a3d;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+    <img src="xianqian.png" style="width: 100%; display: block;">
+    <nav class="city-nav">
+        <a href="index.html">首页</a >
+        <a href="beijing.html">北京</a >
+        <a href="chengdu.html">成都</a >
+        <a href="xian.html" class="active">西安</a >
+        <a href="changsha.html">长沙</a >
+        <a href="hangzhou.html">杭州</a >
+    </nav>
+    <h1 style="font-family:'SimHei';text-align:center;">西安</h1>
+    <p>西安，一座十三朝古都，盛满盛世风华。城墙青砖诉说千年故事，大街小巷飘着烟火香气，历史遗迹和现代闹市静静相依。</p >
+    <p>来西安，必打卡这些地方：</p >
+    <p>西安城墙：可以骑车绕城，看古城风貌，傍晚看日落超美；</p >
+    <img src="xianchengqiang.jpg" width="500">
+    <p>大雁塔&大唐不夜城：盛唐风光，灯火璀璨，沉浸式感受大唐繁华；</p >
+    <img src="datangbuyecheng.jpg" width="500">
+    <p>秦始皇兵马俑：世界奇迹，近距离见证大秦的磅礴气势；</p >
+    <img src="qinshihuangbingmayong.jpg" width="500">
+    <p>华清宫：皇家温泉园林，山水相伴，藏着盛唐往事；</p >
+    <img src="huaqinggong.jpg" width="500">
+    <p> 陕西历史博物馆：提前预约，海量国宝，读懂千年华夏；</p >
+    <img src="shanxilishibowuguan.jpg" width="500">
+    <p>美食别错过：肉夹馍、羊肉泡馍、biangbiang面、甑糕、油泼面、胡辣汤。</p >
+    <p>出行小贴士：博物馆、兵马俑一定要提前预约；春秋游玩舒适；地铁覆盖大部分景点。</p >
+</body>
+</html>

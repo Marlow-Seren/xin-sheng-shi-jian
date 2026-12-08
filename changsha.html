@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>第四个推荐地点：长沙</title>
+    <style>
+    
+    body {
+        margin: 0;
+        padding: 0;
+        background-color: #ffffff; 
+        overflow-x: hidden; 
+        position: relative;
+    }
+
+    
+    body::before {
+        content: "";
+        position: fixed;
+        top: -10%;
+        left: -10%;
+        width: 50vw;
+        height: 50vw;
+        background: radial-gradient(circle, rgba(255,182,193,0.8) 0%, rgba(255,255,255,0) 70%); 
+        filter: blur(50px); 
+        z-index: -1;
+        animation: float1 4s infinite alternate ease-in-out; 
+    }
+
+    body::after {
+        content: "";
+        position: fixed;
+        bottom: -10%;
+        right: -10%;
+        width: 60vw;
+        height: 60vw;
+        background: radial-gradient(circle, rgba(173,216,230,0.8) 0%, rgba(255,255,255,0) 70%); 
+        filter: blur(50px);
+        z-index: -1;
+        animation: float2 6s infinite alternate ease-in-out;
+    }
+
+    
+    @keyframes float1 {
+        0% { transform: translate(0, 0); }
+        100% { transform: translate(15vw, 10vh); }
+    }
+
+    @keyframes float2 {
+        0% { transform: translate(0, 0); }
+        100% { transform: translate(-15vw, -10vh); }
+    }
+
+   
+    img {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    img:hover {
+        transform: scale(1.05);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        position: relative; 
+        z-index: 10;        
+    }
+    .city-nav {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(6px);
+  text-align: center;
+  padding: 12px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #ddd;
+}
+
+.city-nav a {
+  margin: 0 18px;
+  font-size: 16px;
+  color: #333;
+  text-decoration: none;
+  font-family: "SimHei", sans-serif;
+}
+
+.city-nav a:hover {
+  color: #d94a3d;
+  border-bottom: 2px solid #d94a3d;
+  padding-bottom: 4px;
+}
+
+.city-nav a.active {
+  color: #d94a3d;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+    <img src="changshaqian.png" style="width: 100%; display: block;">
+    <nav class="city-nav">
+        <a href="index.html">首页</a >
+        <a href="beijing.html">北京</a >
+        <a href="chengdu.html">成都</a >
+        <a href="xian.html">西安</a >
+        <a href="changsha.html" class="active">长沙</a >
+        <a href="hangzhou.html">杭州</a >
+    </nav>
+    <h1 style="font-family:'SimHei';text-align:center;">长沙</h1>
+    <p>长沙，一座热烈鲜活、浸润湖湘文脉的城市。湘江奔涌承载红色记忆，老街巷陌满是热辣烟火，古韵山水和新潮热闹相融共生。</p >
+    <p>来长沙，必打卡这些地方：</p >
+    <p>岳麓山：山林清幽，爱晚亭藏着红叶诗意，登顶俯瞰全城湘江；</p >
+    <img src="yuelushan.jpg" width="500">
+    <p>橘子洲：湘江江心的绿洲，打卡青年毛泽东雕像，傍晚江风惬意；</p >
+    <img src="juzizhou.jpg" width="500">
+    <p>湖南省博物馆：提前预约，探访马王堆文物，品读千年湖湘文明；</p >
+    <img src="hunanshengbowuguan.jpg" width="500">
+    <p>太平街&坡子街：老长沙老街，小吃云集，感受热闹市井气息；</p >
+    <img src="taipingjie.jpg" width="500">
+    <p> 杜甫江阁：临江古阁，夜晚灯光很美，适合眺望湘江夜景；</p >
+    <img src="dufujiangge.jpg" width="500">
+    <p>美食别错过：臭豆腐、糖油粑粑、口味虾、剁椒鱼头、米粉、刮凉粉。</p >
+    <p>出行小贴士：省博、橘子洲需要提前预约；夏季炎热注意防暑；地铁覆盖多数景点，节假日人流量大建议错峰游玩。</p >
+</body>
+</html>
