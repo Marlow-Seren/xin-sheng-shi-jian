@@ -14,7 +14,7 @@ body.page-home {
     margin: 0;
     padding: 60px 20px;
     font-family: 'SimHei', 'Microsoft YaHei', sans-serif;
-    background-color: #f5f7fa;
+    background-color: transparent;   /* 别盖住 z-index:-1 的背景照片 */
     color: #121111;
     min-height: 100vh;
 }
