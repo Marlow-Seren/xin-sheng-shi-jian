@@ -128,43 +128,43 @@ body.page-city {
     font-family: 'Microsoft YaHei', sans-serif;
 }
 
-/* 页面上两团淡淡的光斑，缓慢漂移，避免大面积留白显得单调 */
+/* 页面上两团淡淡的光斑，分居右上一处、右下一处，缓慢漂移 */
 body.page-city::before,
 body.page-city::after {
     content: "";
-    position: fixed;
-    width: 55vw;
-    height: 55vw;
+    position: absolute;      /* 跟着页面走，不是钉在屏幕上 */
+    width: 36vw;
+    height: 36vw;
     border-radius: 50%;
-    filter: blur(40px);
+    filter: blur(60px);
     pointer-events: none;
     z-index: -1;
 }
 
 body.page-city::before {
-    top: 6vh;
+    top: 26%;
     right: -10vw;
     background: radial-gradient(circle closest-side,
-        rgba(255, 182, 193, 0.75) 0%, rgba(255, 182, 193, 0) 100%);
-    animation: drift-a 18s ease-in-out infinite alternate;
+        rgba(255, 182, 193, 0.5) 0%, rgba(255, 182, 193, 0) 100%);
+    animation: drift-a 20s ease-in-out infinite alternate;
 }
 
 body.page-city::after {
-    bottom: 6vh;
+    top: 74%;
     right: -10vw;
     background: radial-gradient(circle closest-side,
-        rgba(173, 216, 230, 0.75) 0%, rgba(173, 216, 230, 0) 100%);
-    animation: drift-b 22s ease-in-out infinite alternate;
+        rgba(173, 216, 230, 0.5) 0%, rgba(173, 216, 230, 0) 100%);
+    animation: drift-b 24s ease-in-out infinite alternate;
 }
 
 @keyframes drift-a {
     from { transform: translate(0, 0); }
-    to   { transform: translate(7vw, 5vh); }
+    to   { transform: translate(3vw, 3vh); }
 }
 
 @keyframes drift-b {
     from { transform: translate(0, 0); }
-    to   { transform: translate(-7vw, -5vh); }
+    to   { transform: translate(-3vw, -3vh); }
 }
 
 .city-banner {
