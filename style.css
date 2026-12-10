@@ -119,52 +119,59 @@ body.page-home {
 .city-changsha { --accent: #c2452d; }
 .city-hangzhou { --accent: #2e6f8e; }
 
+/* 白底交给 html，body 透明，负层级的光斑才不会被 body 的底色整个盖住 */
+html { background-color: #ffffff; }
+
 body.page-city {
     margin: 0;
     padding: 0;
-    background-color: #ffffff;
+    background-color: transparent;
     overflow-x: hidden;
-    position: relative;      /* 让下面的负层级光斑压在底色之上 */
+    position: relative;
     font-family: 'Microsoft YaHei', sans-serif;
 }
 
-/* 页面上两团淡淡的光斑，分居右上一处、右下一处，缓慢漂移 */
+/* 页面上两团淡淡的光斑，一在页面上方、一在页面下方，上下拉开，各自缓慢游走 */
 body.page-city::before,
 body.page-city::after {
     content: "";
-    position: absolute;      /* 跟着页面走，不是钉在屏幕上 */
-    width: 36vw;
-    height: 36vw;
+    position: absolute;      /* 跟着页面走，占满整页高度 */
     border-radius: 50%;
-    filter: blur(60px);
+    filter: blur(80px);
     pointer-events: none;
     z-index: -1;
 }
 
+/* 粉色：页面上方 */
 body.page-city::before {
-    top: 26%;
-    right: -10vw;
+    top: -2%;
+    right: -8vw;
+    width: 78vw;
+    height: 78vw;
     background: radial-gradient(circle closest-side,
-        rgba(255, 182, 193, 0.5) 0%, rgba(255, 182, 193, 0) 100%);
-    animation: drift-a 20s ease-in-out infinite alternate;
+        rgba(255, 182, 193, 0.50) 0%, rgba(255, 182, 193, 0.30) 45%, rgba(255, 182, 193, 0) 100%);
+    animation: drift-a 22s ease-in-out infinite alternate;
 }
 
+/* 蓝色：页面下方，与粉色相隔大半个页面 */
 body.page-city::after {
-    top: 74%;
-    right: -10vw;
+    top: 52%;
+    right: -14vw;
+    width: 82vw;
+    height: 82vw;
     background: radial-gradient(circle closest-side,
-        rgba(173, 216, 230, 0.5) 0%, rgba(173, 216, 230, 0) 100%);
-    animation: drift-b 24s ease-in-out infinite alternate;
+        rgba(173, 216, 230, 0.46) 0%, rgba(173, 216, 230, 0.28) 45%, rgba(173, 216, 230, 0) 100%);
+    animation: drift-b 28s ease-in-out infinite alternate;
 }
 
 @keyframes drift-a {
     from { transform: translate(0, 0); }
-    to   { transform: translate(3vw, 3vh); }
+    to   { transform: translate(6vw, 8vh); }
 }
 
 @keyframes drift-b {
     from { transform: translate(0, 0); }
-    to   { transform: translate(-3vw, -3vh); }
+    to   { transform: translate(-6vw, -8vh); }
 }
 
 .city-banner {
