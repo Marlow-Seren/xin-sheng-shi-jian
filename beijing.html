@@ -1,123 +1,37 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>第一个推荐地点：北京</title>
-    <style>
-    
-    body {
-        margin: 0;
-        padding: 0;
-        background-color: #ffffff; 
-        overflow-x: hidden; 
-        position: relative;
-    }
-
-    
-    body::before {
-        content: "";
-        position: fixed;
-        top: -10%;
-        left: -10%;
-        width: 50vw;
-        height: 50vw;
-        background: radial-gradient(circle, rgba(255,182,193,0.8) 0%, rgba(255,255,255,0) 70%); 
-        filter: blur(50px); 
-        z-index: -1;
-        animation: float1 4s infinite alternate ease-in-out; 
-    }
-
-    body::after {
-        content: "";
-        position: fixed;
-        bottom: -10%;
-        right: -10%;
-        width: 60vw;
-        height: 60vw;
-        background: radial-gradient(circle, rgba(173,216,230,0.8) 0%, rgba(255,255,255,0) 70%); 
-        filter: blur(50px);
-        z-index: -1;
-        animation: float2 6s infinite alternate ease-in-out;
-    }
-
-    
-    @keyframes float1 {
-        0% { transform: translate(0, 0); }
-        100% { transform: translate(15vw, 10vh); }
-    }
-
-    @keyframes float2 {
-        0% { transform: translate(0, 0); }
-        100% { transform: translate(-15vw, -10vh); }
-    }
-
-   
-    img {
-        transition: transform 0.3s ease, box-shadow 0.3s ease;
-    }
-    img:hover {
-        transform: scale(1.05);
-        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
-        position: relative; 
-        z-index: 10;        
-    }
-    .city-nav {
-  width: 100%;
-  background: rgba(255, 255, 255, 0.85);
-  backdrop-filter: blur(6px);
-  text-align: center;
-  padding: 12px 0;
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  border-bottom: 1px solid #ddd;
-}
-
-.city-nav a {
-  margin: 0 18px;
-  font-size: 16px;
-  color: #333;
-  text-decoration: none;
-  font-family: "SimHei", sans-serif;
-}
-
-.city-nav a:hover {
-  color: #d94a3d;
-  border-bottom: 2px solid #d94a3d;
-  padding-bottom: 4px;
-}
-
-.city-nav a.active {
-  color: #d94a3d;
-  font-weight: bold;
-}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第一个推荐地点：北京</title>
+<link rel="stylesheet" href="style.css">
 </head>
+<body class="page-city city-beijing">
 <body>
-    <img src="beijingqian.png" style="width: 100%; display: block;">
-    <nav class="city-nav">
-        <a href="index.html">首页</a >
-        <a href="beijing.html" class="active">北京</a >
-        <a href="chengdu.html">成都</a >
-        <a href="xian.html">西安</a >
-        <a href="changsha.html">长沙</a >
-        <a href="hangzhou.html">杭州</a >
+    <header><img class="city-banner" src="beijingqian.png" alt="北京页顶部插画：红墙黄瓦与故宫、天坛剪影"></header>
+    <nav class="city-nav" aria-label="站点导航">
+        <a href="index.html">首页</a>
+        <a href="beijing.html" class="active" aria-current="page">北京</a>
+        <a href="chengdu.html">成都</a>
+        <a href="xian.html">西安</a>
+        <a href="changsha.html">长沙</a>
+        <a href="hangzhou.html">杭州</a>
     </nav>
-    <h1 style="font-family:'SimHei';text-align:center;">北京</h1>
-    <p>北京，一座承载千年历史又充满烟火气息的城市。红墙黄瓦藏着王朝旧事，胡同街巷裹着人间烟火，现代高楼与古老城墙在此共生。</p >
-    <p>来北京，必打卡这些地方：</p >
-    <p>故宫：走进紫禁城，看红墙金瓦，感受皇家恢弘，建议提前预约，避开人流高峰；</p >
-    <img src="gugong.jpg" width="500">
-    <p>八达岭/慕田峪长城：登万里长城，远眺群山，体会“不到长城非好汉”；</p >
-    <img src="changcheng.jpg" width="500">
-    <p>天坛：古人祭天的圣地，看祈年殿精巧的古建美学；</p >
-    <img src="tiantan.jpg" width="500">
-    <p>颐和园：皇家园林，湖光山色，适合慢悠悠散步；</p >
-    <img src="yiheyuan.jpg" width="500">
-    <p>国家博物馆：免费预约，海量文物，读懂华夏历史。</p >
-    <img src="guojiabowuguan.jpg" width="500">
-    <p>美食别错过：烤鸭、炸酱面、豆汁儿焦圈、卤煮、糖火烧、驴打滚。</p >
-    <p>出行小贴士：热门景点大多需要提前线上预约；春秋两季最适合游玩；地铁四通八达，是市内出行首选。</p >
+    <main><h1>北京</h1>
+    <p>北京，一座承载千年历史又充满烟火气息的城市。红墙黄瓦藏着王朝旧事，胡同街巷裹着人间烟火，现代高楼与古老城墙在此共生。</p>
+    <p>来北京，必打卡这些地方：</p>
+    <p>故宫：走进紫禁城，看红墙金瓦，感受皇家恢弘，建议提前预约，避开人流高峰；</p>
+    <img src="gugong.jpg" alt="北京 · 故宫" width="500">
+    <p>八达岭/慕田峪长城：登万里长城，远眺群山，体会“不到长城非好汉”；</p>
+    <img src="changcheng.jpg" alt="北京 · 八达岭与慕田峪长城" width="500">
+    <p>天坛：古人祭天的圣地，看祈年殿精巧的古建美学；</p>
+    <img src="tiantan.jpg" alt="北京 · 天坛" width="500">
+    <p>颐和园：皇家园林，湖光山色，适合慢悠悠散步；</p>
+    <img src="yiheyuan.jpg" alt="北京 · 颐和园" width="500">
+    <p>国家博物馆：免费预约，海量文物，读懂华夏历史。</p>
+    <img src="guojiabowuguan.jpg" alt="北京 · 国家博物馆" width="500">
+    <p>美食别错过：烤鸭、炸酱面、豆汁儿焦圈、卤煮、糖火烧、驴打滚。</p>
+    <p>出行小贴士：热门景点大多需要提前线上预约；春秋两季最适合游玩；地铁四通八达，是市内出行首选。</p>
+</main>
 </body>
-</html>
+</html></html>
